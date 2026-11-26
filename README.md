@@ -13,6 +13,8 @@ brew tap jaizendra-netizen/gtm-tool-finder
 brew install gtm-tool-finder
 ```
 
+If Homebrew 7 reports an untrusted tap, run `brew trust jaizendra-netizen/gtm-tool-finder` once and repeat the install.
+
 ## Use
 
 ```sh
