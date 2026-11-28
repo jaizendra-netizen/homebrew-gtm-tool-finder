@@ -1,0 +1,10 @@
+{
+  "name": "Homebrew tap for GTM Tool Finder",
+  "description": "Homebrew tap: gtm-tool-finder CLI by OneGTMLab (GTM tool directory search)",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
